@@ -1,0 +1,2 @@
+2026-05-31 18:13:17.928 | ERROR    | __main__:organize_directory:46 - Directory /home/kelvin/Documents/MY BOOKS/Documents does not exist.
+2026-05-31 18:13:21.883 | INFO     | __main__:send_email_report:173 - Email report with Excel attachment sent successfully.

@@ -1,0 +1,131 @@
+2026-05-22 15:57:38.221 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Downloads
+2026-05-22 15:57:38.222 | INFO     | __main__:organize_directory:73 - Moved: .~lock.m_ajira_data_with_charts.xlsx# → Others/
+2026-05-22 15:57:38.222 | ERROR    | __main__:organize_directory:83 - Failed to move .~lock.m_ajira_data_with_charts.xlsx#: [Errno 2] No such file or directory: '/home/kelvin/Downloads/.~lock.m_ajira_data_with_charts.xlsx#'
+2026-05-22 15:57:38.222 | INFO     | __main__:organize_directory:73 - Moved: m_ajira_data_with_charts.xlsx → Documents/
+2026-05-22 15:57:38.223 | ERROR    | __main__:organize_directory:83 - Failed to move m_ajira_data_with_charts.xlsx: [Errno 2] No such file or directory: '/home/kelvin/Downloads/m_ajira_data_with_charts.xlsx'
+2026-05-22 15:57:38.223 | INFO     | __main__:organize_directory:73 - Moved: xampp-linux-x64-8.2.12-0-installer.run → Others/
+2026-05-22 15:57:38.223 | ERROR    | __main__:organize_directory:83 - Failed to move xampp-linux-x64-8.2.12-0-installer.run: [Errno 2] No such file or directory: '/home/kelvin/Downloads/xampp-linux-x64-8.2.12-0-installer.run'
+2026-05-22 15:57:38.223 | INFO     | __main__:organize_directory:86 - Organization complete. Success: 3, Failed: 3
+2026-05-22 15:57:38.223 | WARNING  | __main__:send_email_report:119 - Email credentials missing. Skipping report.
+2026-05-22 16:00:36.555 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Downloads
+2026-05-22 16:00:36.555 | INFO     | __main__:organize_directory:86 - Organization complete. Success: 0, Failed: 0
+2026-05-22 16:00:39.533 | ERROR    | __main__:send_email_report:162 - Failed to send email: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-45eb6ccd211sm4828953f8f.10 - gsmtp')
+2026-05-22 16:01:55.048 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Downloads
+2026-05-22 16:01:55.049 | INFO     | __main__:organize_directory:86 - Organization complete. Success: 0, Failed: 0
+2026-05-22 16:01:58.122 | ERROR    | __main__:send_email_report:162 - Failed to send email: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-490424974a8sm23349855e9.4 - gsmtp')
+2026-05-22 16:04:16.745 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Downloads
+2026-05-22 16:04:16.745 | INFO     | __main__:organize_directory:86 - Organization complete. Success: 0, Failed: 0
+2026-05-22 16:04:22.668 | INFO     | __main__:send_email_report:159 - Email report with Excel attachment sent successfully.
+2026-05-22 16:14:54.215 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Downloads
+2026-05-22 16:14:54.216 | INFO     | __main__:organize_directory:86 - Organization complete. Success: 0, Failed: 0
+2026-05-22 16:15:03.411 | INFO     | __main__:send_email_report:162 - Email report with Excel attachment sent successfully.
+2026-05-22 16:18:30.194 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Documents/MY BOOKS
+2026-05-22 16:18:30.195 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_expositors_study_bible_-_Jimmy_swaggart.pdf → Documents/
+2026-05-22 16:18:30.195 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_expositors_study_bible_-_Jimmy_swaggart.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_expositors_study_bible_-_Jimmy_swaggart.pdf'
+2026-05-22 16:18:30.196 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_Magic_of_Thinking_Big_-_David_J_Schwartz.pdf → Documents/
+2026-05-22 16:18:30.196 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_Magic_of_Thinking_Big_-_David_J_Schwartz.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_Magic_of_Thinking_Big_-_David_J_Schwartz.pdf'
+2026-05-22 16:18:30.196 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_Jewish_phenomenon_-_Steven_silbiger.pdf → Documents/
+2026-05-22 16:18:30.197 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_Jewish_phenomenon_-_Steven_silbiger.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_Jewish_phenomenon_-_Steven_silbiger.pdf'
+2026-05-22 16:18:30.197 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_How_to_win_friends_and_influence_people_1936_-_Dale_Carnegie.pdf → Documents/
+2026-05-22 16:18:30.197 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_How_to_win_friends_and_influence_people_1936_-_Dale_Carnegie.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_How_to_win_friends_and_influence_people_1936_-_Dale_Carnegie.pdf'
+2026-05-22 16:18:30.198 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Rich_Dad_Poor_Dad_-_Robert_Kiyosaki.pdf → Documents/
+2026-05-22 16:18:30.198 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Rich_Dad_Poor_Dad_-_Robert_Kiyosaki.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Rich_Dad_Poor_Dad_-_Robert_Kiyosaki.pdf'
+2026-05-22 16:18:30.198 | INFO     | __main__:organize_directory:73 - Moved: The 7 habits of highly effective people.pdf → Documents/
+2026-05-22 16:18:30.199 | ERROR    | __main__:organize_directory:83 - Failed to move The 7 habits of highly effective people.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/The 7 habits of highly effective people.pdf'
+2026-05-22 16:18:30.199 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_Daily_Laws_366_Meditations_on_Power_Seduction_Mastery_Strategy_and_Human_Nature_-_Robert_Greene.pdf → Documents/
+2026-05-22 16:18:30.199 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_Daily_Laws_366_Meditations_on_Power_Seduction_Mastery_Strategy_and_Human_Nature_-_Robert_Greene.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_Daily_Laws_366_Meditations_on_Power_Seduction_Mastery_Strategy_and_Human_Nature_-_Robert_Greene.pdf'
+2026-05-22 16:18:30.200 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Atomic_habits_-_James.pdf → Documents/
+2026-05-22 16:18:30.201 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Atomic_habits_-_James.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Atomic_habits_-_James.pdf'
+2026-05-22 16:18:30.201 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_SELL_LIKE_CRAZY_-_Sabri_Suby.pdf → Documents/
+2026-05-22 16:18:30.202 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_SELL_LIKE_CRAZY_-_Sabri_Suby.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_SELL_LIKE_CRAZY_-_Sabri_Suby.pdf'
+2026-05-22 16:18:30.202 | INFO     | __main__:organize_directory:73 - Moved: Download The Red Pill Handbook 2nd Ed.pdf ( PDFDrive ).pdf → Documents/
+2026-05-22 16:18:30.203 | ERROR    | __main__:organize_directory:83 - Failed to move Download The Red Pill Handbook 2nd Ed.pdf ( PDFDrive ).pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/Download The Red Pill Handbook 2nd Ed.pdf ( PDFDrive ).pdf'
+2026-05-22 16:18:30.203 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_Secret_Door_To_Success__Your_Guide_to_-_Mitch_Horowitz.pdf → Documents/
+2026-05-22 16:18:30.203 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_Secret_Door_To_Success__Your_Guide_to_-_Mitch_Horowitz.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_Secret_Door_To_Success__Your_Guide_to_-_Mitch_Horowitz.pdf'
+2026-05-22 16:18:30.204 | INFO     | __main__:organize_directory:73 - Moved: The 80_20 investor _ investing in an uncertain and complex world -- how to simplify investing with a single principle ( PDFDrive ).pdf → Documents/
+2026-05-22 16:18:30.204 | ERROR    | __main__:organize_directory:83 - Failed to move The 80_20 investor _ investing in an uncertain and complex world -- how to simplify investing with a single principle ( PDFDrive ).pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/The 80_20 investor _ investing in an uncertain and complex world -- how to simplify investing with a single principle ( PDFDrive ).pdf'
+2026-05-22 16:18:30.204 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Semen_Retention_Miracle_-_Joseph_Peterson.pdf → Documents/
+2026-05-22 16:18:30.205 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Semen_Retention_Miracle_-_Joseph_Peterson.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Semen_Retention_Miracle_-_Joseph_Peterson.pdf'
+2026-05-22 16:18:30.205 | INFO     | __main__:organize_directory:73 - Moved: 28 COMMANDMENTS B&W.pdf → Documents/
+2026-05-22 16:18:30.205 | ERROR    | __main__:organize_directory:83 - Failed to move 28 COMMANDMENTS B&W.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/28 COMMANDMENTS B&W.pdf'
+2026-05-22 16:18:30.206 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Outwitting_the_Devil_-_Napoleon_Hill.pdf → Documents/
+2026-05-22 16:18:30.206 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Outwitting_the_Devil_-_Napoleon_Hill.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Outwitting_the_Devil_-_Napoleon_Hill.pdf'
+2026-05-22 16:18:30.206 | INFO     | __main__:organize_directory:73 - Moved: the-game-of-life-and-how-to-play-it-csl-asheville.pdf → Documents/
+2026-05-22 16:18:30.207 | ERROR    | __main__:organize_directory:83 - Failed to move the-game-of-life-and-how-to-play-it-csl-asheville.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/the-game-of-life-and-how-to-play-it-csl-asheville.pdf'
+2026-05-22 16:18:30.207 | INFO     | __main__:organize_directory:73 - Moved: The Art of Less Doing_ One Entrepreneur’s Formula for a Beautiful Life ( PDFDrive ).pdf → Documents/
+2026-05-22 16:18:30.208 | ERROR    | __main__:organize_directory:83 - Failed to move The Art of Less Doing_ One Entrepreneur’s Formula for a Beautiful Life ( PDFDrive ).pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/The Art of Less Doing_ One Entrepreneur’s Formula for a Beautiful Life ( PDFDrive ).pdf'
+2026-05-22 16:18:30.208 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_College_Scam_-_Charlie_Kirk.pdf → Documents/
+2026-05-22 16:18:30.209 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_College_Scam_-_Charlie_Kirk.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_College_Scam_-_Charlie_Kirk.pdf'
+2026-05-22 16:18:30.209 | INFO     | __main__:organize_directory:73 - Moved: The 5 AM Club_ Own Your Morning. Elevate Your Life. ( PDFDrive ).pdf → Documents/
+2026-05-22 16:18:30.210 | ERROR    | __main__:organize_directory:83 - Failed to move The 5 AM Club_ Own Your Morning. Elevate Your Life. ( PDFDrive ).pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/The 5 AM Club_ Own Your Morning. Elevate Your Life. ( PDFDrive ).pdf'
+2026-05-22 16:18:30.210 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_5_Types_of_Wealth_-_Sahil_Bloom.pdf → Documents/
+2026-05-22 16:18:30.211 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_5_Types_of_Wealth_-_Sahil_Bloom.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_5_Types_of_Wealth_-_Sahil_Bloom.pdf'
+2026-05-22 16:18:30.211 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_48_laws_of_powers_-_Robert_Greene.pdf → Documents/
+2026-05-22 16:18:30.212 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_48_laws_of_powers_-_Robert_Greene.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_48_laws_of_powers_-_Robert_Greene.pdf'
+2026-05-22 16:18:30.212 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Mastery_-_Robert_Greene.pdf → Documents/
+2026-05-22 16:18:30.213 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Mastery_-_Robert_Greene.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Mastery_-_Robert_Greene.pdf'
+2026-05-22 16:18:30.213 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_richest_man_in_babylon_-_George_S_clarson.pdf → Documents/
+2026-05-22 16:18:30.214 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_richest_man_in_babylon_-_George_S_clarson.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_richest_man_in_babylon_-_George_S_clarson.pdf'
+2026-05-22 16:18:30.214 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_Science_of_Getting_Rich_-_Wallace_D_Wattles_Charles_Conrad.pdf → Documents/
+2026-05-22 16:18:30.215 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_Science_of_Getting_Rich_-_Wallace_D_Wattles_Charles_Conrad.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_Science_of_Getting_Rich_-_Wallace_D_Wattles_Charles_Conrad.pdf'
+2026-05-22 16:18:30.215 | INFO     | __main__:organize_directory:73 - Moved: Unconfirmed 470725.crdownload → Others/
+2026-05-22 16:18:30.216 | ERROR    | __main__:organize_directory:83 - Failed to move Unconfirmed 470725.crdownload: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/Unconfirmed 470725.crdownload'
+2026-05-22 16:18:30.217 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Wealth_Exposed__This_Short_Argument_I_Over_-_MJ_DeMarco.pdf → Documents/
+2026-05-22 16:18:30.217 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Wealth_Exposed__This_Short_Argument_I_Over_-_MJ_DeMarco.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Wealth_Exposed__This_Short_Argument_I_Over_-_MJ_DeMarco.pdf'
+2026-05-22 16:18:30.218 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_psychological_of_money_Indonesian_Edition_-_Morgan_housel.pdf → Documents/
+2026-05-22 16:18:30.218 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_psychological_of_money_Indonesian_Edition_-_Morgan_housel.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_psychological_of_money_Indonesian_Edition_-_Morgan_housel.pdf'
+2026-05-22 16:18:30.219 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Think_and_grow_rich_-_Napoleon_hills.pdf → Documents/
+2026-05-22 16:18:30.219 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Think_and_grow_rich_-_Napoleon_hills.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Think_and_grow_rich_-_Napoleon_hills.pdf'
+2026-05-22 16:18:30.220 | INFO     | __main__:organize_directory:73 - Moved: Outsmarting Reality - Nero Knowledge.pdf → Documents/
+2026-05-22 16:18:30.220 | ERROR    | __main__:organize_directory:83 - Failed to move Outsmarting Reality - Nero Knowledge.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/Outsmarting Reality - Nero Knowledge.pdf'
+2026-05-22 16:18:30.221 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_Rules_of_Wealth_-_Richard_Templar.pdf → Documents/
+2026-05-22 16:18:30.221 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_Rules_of_Wealth_-_Richard_Templar.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_Rules_of_Wealth_-_Richard_Templar.pdf'
+2026-05-22 16:18:30.222 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_Your_Word_Is_Your_Wand_-_Florence_Scovel_Shinn.pdf → Documents/
+2026-05-22 16:18:30.222 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_Your_Word_Is_Your_Wand_-_Florence_Scovel_Shinn.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_Your_Word_Is_Your_Wand_-_Florence_Scovel_Shinn.pdf'
+2026-05-22 16:18:30.223 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_UNPLUGGED_-_Aliet_Jacob.pdf → Documents/
+2026-05-22 16:18:30.223 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_UNPLUGGED_-_Aliet_Jacob.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_UNPLUGGED_-_Aliet_Jacob.pdf'
+2026-05-22 16:18:30.224 | INFO     | __main__:organize_directory:73 - Moved: The POWER of Your Subconscious Mind ( PDFDrive ).pdf → Documents/
+2026-05-22 16:18:30.225 | ERROR    | __main__:organize_directory:83 - Failed to move The POWER of Your Subconscious Mind ( PDFDrive ).pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/The POWER of Your Subconscious Mind ( PDFDrive ).pdf'
+2026-05-22 16:18:30.225 | INFO     | __main__:organize_directory:73 - Moved: _OceanofPDF.com_The_Kybalion_Hermetic_Philosophy_-_Three_Initiates.pdf → Documents/
+2026-05-22 16:18:30.226 | ERROR    | __main__:organize_directory:83 - Failed to move _OceanofPDF.com_The_Kybalion_Hermetic_Philosophy_-_Three_Initiates.pdf: [Errno 2] No such file or directory: '/home/kelvin/Documents/MY BOOKS/_OceanofPDF.com_The_Kybalion_Hermetic_Philosophy_-_Three_Initiates.pdf'
+2026-05-22 16:18:30.226 | INFO     | __main__:organize_directory:86 - Organization complete. Success: 34, Failed: 34
+2026-05-22 16:18:34.653 | INFO     | __main__:send_email_report:162 - Email report with Excel attachment sent successfully.
+2026-05-22 16:20:00.392 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Downloads
+2026-05-22 16:20:00.393 | INFO     | __main__:organize_directory:99 - Organization complete. Success: 0, Failed: 0
+2026-05-22 16:20:06.290 | INFO     | __main__:send_email_report:175 - Email report with Excel attachment sent successfully.
+2026-05-22 16:23:11.882 | INFO     | __main__:organize_directory:50 - Starting organization of /home/kelvin/Documents/MY BOOKS/Documents
+2026-05-22 16:23:11.884 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_expositors_study_bible_-_Jimmy_swaggart.pdf -> Documents/
+2026-05-22 16:23:11.884 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_Magic_of_Thinking_Big_-_David_J_Schwartz.pdf -> Documents/
+2026-05-22 16:23:11.885 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_Jewish_phenomenon_-_Steven_silbiger.pdf -> Documents/
+2026-05-22 16:23:11.885 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_How_to_win_friends_and_influence_people_1936_-_Dale_Carnegie.pdf -> Documents/
+2026-05-22 16:23:11.886 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Rich_Dad_Poor_Dad_-_Robert_Kiyosaki.pdf -> Documents/
+2026-05-22 16:23:11.886 | INFO     | __main__:organize_directory:86 - Moved: The 7 habits of highly effective people.pdf -> Documents/
+2026-05-22 16:23:11.887 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_Daily_Laws_366_Meditations_on_Power_Seduction_Mastery_Strategy_and_Human_Nature_-_Robert_Greene.pdf -> Documents/
+2026-05-22 16:23:11.887 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Atomic_habits_-_James.pdf -> Documents/
+2026-05-22 16:23:11.887 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_SELL_LIKE_CRAZY_-_Sabri_Suby.pdf -> Documents/
+2026-05-22 16:23:11.888 | INFO     | __main__:organize_directory:86 - Moved: Download The Red Pill Handbook 2nd Ed.pdf ( PDFDrive ).pdf -> Documents/
+2026-05-22 16:23:11.888 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_Secret_Door_To_Success__Your_Guide_to_-_Mitch_Horowitz.pdf -> Documents/
+2026-05-22 16:23:11.889 | INFO     | __main__:organize_directory:86 - Moved: The 80_20 investor _ investing in an uncertain and complex world -- how to simplify investing with a single principle ( PDFDrive ).pdf -> Documents/
+2026-05-22 16:23:11.889 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Semen_Retention_Miracle_-_Joseph_Peterson.pdf -> Documents/
+2026-05-22 16:23:11.889 | INFO     | __main__:organize_directory:86 - Moved: 28 COMMANDMENTS B&W.pdf -> Documents/
+2026-05-22 16:23:11.890 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Outwitting_the_Devil_-_Napoleon_Hill.pdf -> Documents/
+2026-05-22 16:23:11.890 | INFO     | __main__:organize_directory:86 - Moved: the-game-of-life-and-how-to-play-it-csl-asheville.pdf -> Documents/
+2026-05-22 16:23:11.891 | INFO     | __main__:organize_directory:86 - Moved: The Art of Less Doing_ One Entrepreneur’s Formula for a Beautiful Life ( PDFDrive ).pdf -> Documents/
+2026-05-22 16:23:11.891 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_College_Scam_-_Charlie_Kirk.pdf -> Documents/
+2026-05-22 16:23:11.892 | INFO     | __main__:organize_directory:86 - Moved: The 5 AM Club_ Own Your Morning. Elevate Your Life. ( PDFDrive ).pdf -> Documents/
+2026-05-22 16:23:11.892 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_5_Types_of_Wealth_-_Sahil_Bloom.pdf -> Documents/
+2026-05-22 16:23:11.893 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_48_laws_of_powers_-_Robert_Greene.pdf -> Documents/
+2026-05-22 16:23:11.893 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Mastery_-_Robert_Greene.pdf -> Documents/
+2026-05-22 16:23:11.893 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_richest_man_in_babylon_-_George_S_clarson.pdf -> Documents/
+2026-05-22 16:23:11.894 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_Science_of_Getting_Rich_-_Wallace_D_Wattles_Charles_Conrad.pdf -> Documents/
+2026-05-22 16:23:11.894 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Wealth_Exposed__This_Short_Argument_I_Over_-_MJ_DeMarco.pdf -> Documents/
+2026-05-22 16:23:11.895 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_psychological_of_money_Indonesian_Edition_-_Morgan_housel.pdf -> Documents/
+2026-05-22 16:23:11.895 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Think_and_grow_rich_-_Napoleon_hills.pdf -> Documents/
+2026-05-22 16:23:11.896 | INFO     | __main__:organize_directory:86 - Moved: Outsmarting Reality - Nero Knowledge.pdf -> Documents/
+2026-05-22 16:23:11.896 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_Rules_of_Wealth_-_Richard_Templar.pdf -> Documents/
+2026-05-22 16:23:11.896 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_Your_Word_Is_Your_Wand_-_Florence_Scovel_Shinn.pdf -> Documents/
+2026-05-22 16:23:11.897 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_UNPLUGGED_-_Aliet_Jacob.pdf -> Documents/
+2026-05-22 16:23:11.898 | INFO     | __main__:organize_directory:86 - Moved: The POWER of Your Subconscious Mind ( PDFDrive ).pdf -> Documents/
+2026-05-22 16:23:11.898 | INFO     | __main__:organize_directory:86 - Moved: _OceanofPDF.com_The_Kybalion_Hermetic_Philosophy_-_Three_Initiates.pdf -> Documents/
+2026-05-22 16:23:11.898 | INFO     | __main__:organize_directory:107 - Organization complete. Success: 33, Failed: 0
+2026-05-22 16:23:15.945 | INFO     | __main__:send_email_report:173 - Email report with Excel attachment sent successfully.
